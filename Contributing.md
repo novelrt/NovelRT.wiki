@@ -1,0 +1,3 @@
+* NovelRT Core
+
+* NovelRT Interop
