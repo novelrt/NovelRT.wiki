@@ -1,4 +1,2 @@
-# Contents
-
 * Building NovelRT
 
